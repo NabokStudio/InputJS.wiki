@@ -1,8 +1,8 @@
 # Keyboard
 
-`GetButtonDown` return once when button had down;
+`GetButtonDown` return true once when button had down;
 
-`GetButtonUp` return once when button had uped;
+`GetButtonUp` return true once when button had uped;
 
 `GetButton` return true while button have pressed;
 
@@ -13,6 +13,6 @@
 
 `GetMouseUp` return true while mouse have uped;
 
-`GetMouseButtonDown` return once when mouse button had down;
+`GetMouseButtonDown` return true once when mouse button had down;
 
-`GetMouseButtonUp` return once when mouse button had up;
+`GetMouseButtonUp` return true once when mouse button had up;
