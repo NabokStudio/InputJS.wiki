@@ -1,0 +1,17 @@
+# Keyboard
+`GetButtonDown` return once when button had down;
+
+`GetButtonUp` return once when button had uped;
+
+`GetButton` return true while button have pressed;
+
+# Mouse
+`GetMousePosition` return mouse position;
+
+`GetMouseButton` return true while mouse have pressed;
+
+`GetMouseUp` return true while mouse have uped;
+
+`GetMouseButtonDown` return once when mouse button had down;
+
+`GetMouseButtonUp` return once when mouse button had up;
