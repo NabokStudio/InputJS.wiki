@@ -1,18 +1,25 @@
 # Keyboard
 
-`GetButtonDown` return true once when button had down;
+`GetButtonDown(button)` return true once when button had down, where `button` can be a button code or button name;
 
-`GetButtonUp` return true once when button had uped;
+`GetButtonUp(button)` return true once when button had uped, where `button` can be a button code or button name;
 
-`GetButton` return true while button have pressed;
+`GetButton(button)` return true while button have pressed, where `button` can be a button code or button name;
 
 # Mouse
-`GetMousePosition` return mouse position;
+`GetMousePosition()` return mouse position;
 
-`GetMouseButton` return true while mouse have pressed;
+`GetMouseButton()` return true while mouse have pressed;
 
-`GetMouseUp` return true while mouse have uped;
+`GetMouseUp()` return true while mouse have uped;
 
-`GetMouseButtonDown` return true once when mouse button had down;
+`GetMouseButtonDown()` return true once when mouse button had down;
 
-`GetMouseButtonUp` return true once when mouse button had up;
+`GetMouseButtonUp()` return true once when mouse button had up;
+
+# Axis
+`GetAxis(name)` return axis[`name`] parameter;
+
+`CreateNewAxis(name, positive, negative)` create new axis[`name`] with `positive` and `negative` button code or name;
+
+`RemoveAxis(name)` remove axis[`name`];
