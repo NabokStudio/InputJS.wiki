@@ -27,6 +27,12 @@
 
 `GetCtxMenuUp()` return true once when mouse contextmenu button had up;
 
+`SetCursorStyle(style)` will change your cursor style, where `style` can be link (without `url()`) or cursor style name, like `default`, `wait`, etc;
+
+`HideCursor()`, `UnHideCursor([style])` can hide or unhide your cursor (don't work with developer panel [console, elements, etc]), where style can be a cursor style (in default - "default");
+
+`IgnoreMouse()`, `StopIgnoreMouse()` can ignore or stop ignore your mouse, work only with mouse detecting into library;
+
 # Axis
 `GetAxis(name)` return axis[`name`] parameter;
 
