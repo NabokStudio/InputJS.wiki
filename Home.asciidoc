@@ -6,7 +6,7 @@
 
 `GetButton(button)` return true while button have pressed, where `button` can be a button code or button name;
 
-`IgnoreKeys(button)`, `UnIgnoreKeys(button)` - you can ignore (or stop ignore) some keyboard keys, where `button` can be a button code or button name.
+`IgnoreKeys(button)`, `StopIgnoreKeys(button)` (`UnIgnoreKeys` in version 1.1) - you can ignore (or stop ignore) some keyboard keys, where `button` can be a button code or button name;
 
 # Mouse
 `GetMousePosition()` return mouse position;
@@ -18,6 +18,14 @@
 `GetMouseButtonDown()` return true once when mouse button had down;
 
 `GetMouseButtonUp()` return true once when mouse button had up;
+
+`GetCtxMenu()` return true while mouse contextmenu have pressed;
+
+`GetCtxUp()` return true while mouse contextmenu have uped;
+
+`GetCtxMenuDown()` return true once when mouse contextmenu button had down;
+
+`GetCtxMenuUp()` return true once when mouse contextmenu button had up;
 
 # Axis
 `GetAxis(name)` return axis[`name`] parameter;
