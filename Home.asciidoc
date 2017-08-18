@@ -6,6 +6,8 @@
 
 `GetButton(button)` return true while button have pressed, where `button` can be a button code or button name;
 
+`IgnoreKeys(button)`, `UnIgnoreKeys(button)` - you can ignore (or stop ignore) some keyboard keys, where `button` can be a button code or button name.
+
 # Mouse
 `GetMousePosition()` return mouse position;
 
