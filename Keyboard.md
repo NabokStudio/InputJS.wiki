@@ -8,4 +8,4 @@
 
 `getButton(button)` return true while button have pressed, where `button` can be a button code or button name.
 
-`ignoreKeys(button)`, `StopIgnoreKeys(button)` (`UnIgnoreKeys` in version 1.1) - you can ignore (or stop ignore) some keyboard keys, where `button` can be a button code or button name.
+`ignoreKeys(button)`, `stopIgnoreKeys(button)` (`unIgnoreKeys` in version 1.1) - you can ignore (or stop ignore) some keyboard keys, where `button` can be a button code or button name.
